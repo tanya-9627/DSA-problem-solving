@@ -103,6 +103,7 @@ Consistency over perfection. Every problem is an opportunity to learn something 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0022-generate-parentheses/) | Medium |
+| [0078-subsets](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0078-subsets/) | Medium |
 | [0095-unique-binary-search-trees-ii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -116,6 +117,7 @@ Consistency over perfection. Every problem is an opportunity to learn something 
 | [0045-jump-game-ii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0055-jump-game/) | Medium |
+| [0078-subsets](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0078-subsets/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/tanya-9627/DSA-problem-solving/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
@@ -169,4 +171,8 @@ Consistency over perfection. Every problem is an opportunity to learn something 
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0053-maximum-subarray](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0053-maximum-subarray/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0078-subsets](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0078-subsets/) | Medium |
 <!---LeetCode Topics End-->
