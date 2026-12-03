@@ -119,6 +119,7 @@ Consistency over perfection. Every problem is an opportunity to learn something 
 | [0053-maximum-subarray](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0056-merge-intervals/) | Medium |
+| [0057-insert-interval](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0057-insert-interval/) | Medium |
 | [0078-subsets](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0090-subsets-ii/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
