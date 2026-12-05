@@ -124,6 +124,7 @@ Consistency over perfection. Every problem is an opportunity to learn something 
 | [0090-subsets-ii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0090-subsets-ii/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
+| [0134-gas-station](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0134-gas-station/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/tanya-9627/DSA-problem-solving/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [3207-maximum-points-after-enemy-battles](https://github.com/tanya-9627/DSA-problem-solving/tree/main/3207-maximum-points-after-enemy-battles/) | Medium |
 ## Two Pointers
@@ -144,6 +145,7 @@ Consistency over perfection. Every problem is an opportunity to learn something 
 | [0045-jump-game-ii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0134-gas-station](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0134-gas-station/) | Medium |
 | [3207-maximum-points-after-enemy-battles](https://github.com/tanya-9627/DSA-problem-solving/tree/main/3207-maximum-points-after-enemy-battles/) | Medium |
 ## Math
 | Problem Name | Difficulty |
