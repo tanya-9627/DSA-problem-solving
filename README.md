@@ -114,6 +114,7 @@ Consistency over perfection. Every problem is an opportunity to learn something 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0041-first-missing-positive](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0041-first-missing-positive/) | Hard |
 | [0042-trapping-rain-water](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0053-maximum-subarray/) | Medium |
@@ -192,4 +193,8 @@ Consistency over perfection. Every problem is an opportunity to learn something 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0056-merge-intervals/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0041-first-missing-positive](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0041-first-missing-positive/) | Hard |
 <!---LeetCode Topics End-->
