@@ -127,6 +127,7 @@ Consistency over perfection. Every problem is an opportunity to learn something 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
 | [0134-gas-station](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0134-gas-station/) | Medium |
 | [0135-candy](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0135-candy/) | Hard |
+| [0209-minimum-size-subarray-sum](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/tanya-9627/DSA-problem-solving/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [3207-maximum-points-after-enemy-battles](https://github.com/tanya-9627/DSA-problem-solving/tree/main/3207-maximum-points-after-enemy-battles/) | Medium |
 ## Two Pointers
@@ -170,6 +171,7 @@ Consistency over perfection. Every problem is an opportunity to learn something 
 | [0004-median-of-two-sorted-arrays](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0095-unique-binary-search-trees-ii](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -197,4 +199,12 @@ Consistency over perfection. Every problem is an opportunity to learn something 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0041-first-missing-positive](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0041-first-missing-positive/) | Hard |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/tanya-9627/DSA-problem-solving/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 <!---LeetCode Topics End-->
